@@ -46,6 +46,7 @@ npm install -w api -w web
 ### 2. Environment Setup
 
 Both applications already have their `.env` files configured.
+**Note**: Copy .env.example to .env and adjust values if needed.
 
 ### 3. Database Setup
 
