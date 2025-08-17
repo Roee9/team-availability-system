@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+
+# Builds
+dist/
+build/
+*.log
+
+# Environment files
+.env
+.env.* 
+
+# Database
+*.sqlite
+db_data/
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db

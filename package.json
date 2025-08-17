@@ -1,0 +1,20 @@
+{
+    "name": "team-availability-system",
+    "private": true,
+    "workspaces": [
+        "api",
+        "web"
+    ],
+    "scripts": {
+        "dev": "concurrently -n API,WEB -c green,cyan \"npm:dev -w api\" \"npm:dev -w web\"",
+        "build": "npm run build -w api && npm run build -w web",
+        "api:dev": "npm run dev -w api",
+        "web:dev": "npm run dev -w web",
+        "test:api": "npm run test -w api",
+        "test:api:watch": "npm run test:watch -w api"
+    },
+    "devDependencies": {
+        "concurrently": "^9.0.0",
+        "tsx": "^4.20.4"
+    }
+}
